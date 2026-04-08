@@ -117,10 +117,12 @@ export default function Dashboard() {
                     </div>
                   </div>
 
-                  <Button variant="ghost" className={styles.viewBtn}>
-                    View Details
-                    <ChevronRight size={18} />
-                  </Button>
+                  <Link href={`/dashboard/${report.id}`}>
+                    <Button variant="ghost" className={styles.viewBtn}>
+                      View Details
+                      <ChevronRight size={18} />
+                    </Button>
+                  </Link>
                 </div>
               </Card>
             ))}
