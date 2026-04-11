@@ -170,6 +170,26 @@ The application uses a **Neon-Glass** design language:
 
 ---
 
+## 🛠️ Uptime & Supabase Persistence
+
+To prevent the Supabase free tier from pausing due to inactivity, this project includes a health check endpoint.
+
+### Health Check Endpoint
+- **URL**: `https://<your-domain>/api/health`
+- **Method**: `GET`
+- **Response**: `{ "status": "ok" }`
+
+### Automated Monitoring
+It is recommended to hit this endpoint every **24 hours** to ensure the project remains active. You can use free services such as:
+- [UptimeRobot](https://uptimerobot.com/)
+- [cron-job.org](https://cron-job.org/)
+- [Vercel Cron Jobs](https://vercel.com/docs/cron-jobs)
+
+### Vercel Deployment
+This solution is fully compatible with Vercel. Once deployed, simply point your monitoring service to your production URL's `/api/health` path.
+
+---
+
 ## 📜 License
 
 MIT — built for educational and screening purposes.
